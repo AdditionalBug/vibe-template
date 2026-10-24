@@ -1,0 +1,18 @@
+.
+├── .github/
+│   └── workflows/
+│       └── ci-cd.yml             # Automated testing, linting, and deployment pipeline
+├── .cursor/ or .windsurf/          # IDE / AI Agent specific configurations (if applicable)
+│   └── rules/
+├── docs/
+│   ├── architecture.md           # System design, data flow, and tech stack choices
+│   ├── api-reference.md          # API endpoints and integration guides
+│   ├── setup.md                  # Local environment setup instructions
+├── src/                          # Application source code
+├── tests/                        # Automated unit and integration tests
+├── .env.example                  # Template for required environment variables
+├── .gitignore                    # Files and directories to ignore in version control
+├── AGENTS.md                     # Core instructions and behavioral guidelines for AI coding agents
+├── GUIDELINES.md                 # Coding standards, naming conventions, and architecture rules
+├── WORKFLOW.md                   # Step-by-step developer and release workflows
+└── README.md                     # Project overview, quick start, and badge status
