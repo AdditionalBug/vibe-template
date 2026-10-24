@@ -1,4 +1,4 @@
-# Soul Project
+# Soul Project (Template)
 
 [![CI/CD Pipeline](https://github.com/organization/soul/actions/workflows/ci-cd.yml/badge.svg)](.github/workflows/ci-cd.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
